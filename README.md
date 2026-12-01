@@ -38,19 +38,16 @@
 7.Streamlit community cloud->for deployment.
 
 
-**Project Structure**
+## Project Structure
 
+```
 Movie-Recommender-System/
-
-├── app.py                  # Streamlit application
-
-├── movie_dict.pkl           # Processed movie data
-
-├── requirements.txt         # Project dependencies
-
-└── README.md                # Project documentation
-
-
-
-
+├── app.py
+├── movie_dict.pkl
+├── requirements.txt
+├── README.md
+├── .gitignore
+└── notebooks/
+    └── project.ipynb
+```
 
