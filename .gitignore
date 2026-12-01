@@ -3,3 +3,6 @@ __pycache__/
 .idea/
 .streamlit/secrets.toml
 similarity.pkl
+*.csv
+.ipynb_checkpoints/
+Notebook/movie_recommendation_system/*.pkl
